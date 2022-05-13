@@ -6,10 +6,27 @@ Team Members:
 * Evandro Ferreira de Paula Filho
 * Chan Nyein
 
-Project Title: Ballasting System
+Project Title: 
+Ballasting System (bailing)
 
-Brief Description: To develop the ballasting system of a ship for loading condition
+Brief Description: 
+To develop the ballasting (bailing) system for a ship during loading and unloading using sensors and actuators and coding by Arduino and Solidity
 
-Required Sensors : Water Level Sensor + Buzzer + Ultrasound + LED
+Required Sensors and Actuators: 
+Water Level Sensor + Buzzer + Ultrasound + LED + ESP8266 board
 
-Project Development Procedure : 
+Project Development Procedure:
+1. Develop ICPS flowchart
+2. Install and configure Arduino IDE for ESP8266 board
+3. Connect Sensors and Actuators to ESP8266 board
+4. Connect to the internet with ESP8266 board
+5. Design communications architecture
+6.
+ 
+
+
+
+
+
+
+
