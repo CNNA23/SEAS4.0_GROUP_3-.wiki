@@ -21,7 +21,10 @@ Project Development Procedure:
 3. Connect Sensors and Actuators to ESP8266 board
 4. Connect to the internet with ESP8266 board
 5. Design communications architecture
-6.
+6. Upload the collected sensor/actuator data to the Cloud using Dweet.io and freeboard.io
+7. Create a smart contract in Remix IDE coding with Solidity
+
+
  
 
 
