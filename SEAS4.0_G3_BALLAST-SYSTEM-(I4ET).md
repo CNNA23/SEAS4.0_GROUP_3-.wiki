@@ -6,8 +6,10 @@ Team Members:
 *Evandro Ferreira de Paula Filho
 *Chan Nyein
 
-Project Title : Ballasting System
+Project Title: Ballasting System
 
-Brief Description : To develop ballasting system of ship for loading condition
+Brief Description: To develop the ballasting system of a ship for loading condition
 
 Required Sensors : Water Level Sensor + Buzzer + Ultrasound + LED
+
+Project Development Procedure : 
